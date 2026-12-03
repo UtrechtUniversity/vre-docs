@@ -13,16 +13,21 @@ support: UU
 
 ## Description
 
-[Ray](https://docs.ray.io/) is a *distributed computing* framework for running Python programs in parallel across a cluster of machines. For example, you can use it to run independent analysis tasks in parallel, train or serve models, or perform a hyperparameter search using more CPUs or GPUs than are available on a single workspace. Ray makes it is easy to turn your existing Python code into a parallelized application, with out of the box tools for e.g. parallelizing functions, data flows, and even classes (actors).
+[Ray](https://docs.ray.io/) is a *distributed computing* framework for running Python programs in parallel across a cluster of machines. For example, you can use it to run independent analysis tasks in parallel, train or serve models, or perform a hyperparameter search using more CPUs or GPUs than are available on a single workspace.
 
 A Ray cluster consists of a **head node**, which coordinates the cluster and provides a dashboard, and **worker nodes**, which provide compute resources. Each node is a separate ResearchCloud workspace. One of Ray's great strengths is that it can *autoscale*: it can expand the cluster's resources by creating new workspaces at moments in which more CPUs or GPUs are necessary, and then scale down again.
-
-Ray therefore really shines in cases where it is hard to predict *when* you will need *how much* compute. Imagine, for instance, that you are running a simulation the result of which triggers new runs with different parameters, are using a webscraper that dynamically processes new links depending on what it finds, or are serving a model with highly fluctuating demand. In such cases, Ray helps ensure that you make efficient use of resources and credits: you don't need to run a machine with lots of resources just because you will need them at *some* moments in your workflow.
 
 ::: {.callout-warning}
 Ray on ResearchCloud is currently in beta. [Contact us](../../contact.qmd) to request access to the required catalog items and for help selecting resources. A cluster can create multiple workspaces and consume credits for each of them. Check your wallet, resource limits, and workspace expiry dates regularly.
 :::
 
+### Usecases
+
+Ray makes it is easy to turn your existing Python code into a parallelized application, with out of the box tools for e.g. parallelizing functions, data flows, and even classes (actors).
+
+Ray really shines in cases where it is hard to predict *when* you will need *how much* compute. Imagine, for instance, that you are running a simulation the result of which triggers new runs with different parameters, are using a webscraper that dynamically processes new links depending on what it finds, or are serving a model with highly fluctuating demand. In such cases, Ray helps ensure that you make efficient use of resources and credits: you don't need to run a machine with lots of resources just because you will need them at *some* moments in your workflow.
+
+Ray can also help work around bottlenecks in availability of resources (e.g. GPUs) on ResearchCloud: if a task requires a node with a GPU, Ray will keep trying to allocate a worker node until one becomes available on the system, and then ensure the task is run.
 
 ### Choose how to start a cluster
 
