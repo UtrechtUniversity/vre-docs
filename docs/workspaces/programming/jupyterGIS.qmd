@@ -1,7 +1,5 @@
 --- 
 title: "JupyterGIS"
-execute:
-  echo: false
 software:
 - Python
 - uv
@@ -15,7 +13,7 @@ login:
 - cli
 os_flavor: linux
 os:
-- Ubuntu 22.04
+- Ubuntu 24.04
 data:
 - ResearchDrive
 - irods-icommands
@@ -24,7 +22,6 @@ gpu: true
 admin: true
 support: UU
 workspace_cuda: JupyterGIS GPU
-
 ---
 
 ## Description

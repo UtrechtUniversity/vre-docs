@@ -14,7 +14,7 @@ login:
 - cli
 os_flavor: linux
 os:
-- Ubuntu 22.04
+- Ubuntu 24.04
 data:
 - ResearchDrive
 - irods-icommands
