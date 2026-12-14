@@ -61,7 +61,7 @@ Alternatively, *only those users who are admins in the Collaborative Organisatio
 
 After logging in, the `asreview` command will be on your path. The `ASREVIEW_PATH` environment variable will be set to reflect the location of ASReview's data (default: `/var/www/asreview/asreview_data` if you do __not__ create the workspace with a storage unit, `/data/yourstoragename/asreview_data` if you __did__), so you should be able to interact with it straight away.
 
-Admin users will also be able to use `sudo` (after entering their time-based passwords).
+Admin users will also be able to use `sudo`.
 
 ## Usage
 
